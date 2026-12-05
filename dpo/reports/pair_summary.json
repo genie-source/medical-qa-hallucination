@@ -1,0 +1,16 @@
+{
+  "source_answers": 12990,
+  "source_questions": 2598,
+  "review_overlay_count": 1202,
+  "excluded_by_first_reason": {
+    "review_overlay": 1202
+  },
+  "eligible_unique_answers": {
+    "chosen": 2671,
+    "rejected": 8633
+  },
+  "training_questions": 761,
+  "training_pairs": 3036,
+  "pair_policy": "all_unique_correct_wrong_combinations_within_same_question",
+  "provisional_labels": true
+}

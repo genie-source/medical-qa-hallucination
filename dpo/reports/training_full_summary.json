@@ -1,0 +1,59 @@
+{
+  "mode": "full",
+  "model": "LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct",
+  "revision": "e949c91dec92095908d34e6b560af77dd0c993f8",
+  "training_pairs": 3036,
+  "training_questions": 761,
+  "effective_gradient_accumulation_steps": 16,
+  "global_steps": 189,
+  "training_seconds": 1149.7017016410828,
+  "peak_gpu_allocated_gib": 6.6073126792907715,
+  "peak_gpu_reserved_gib": 19.25,
+  "gpu": "NVIDIA RTX 4000 Ada Generation",
+  "metrics": {
+    "train_runtime": 1149.5455,
+    "train_samples_per_second": 2.641,
+    "train_steps_per_second": 0.164,
+    "total_flos": 0.0,
+    "train_loss": 0.6836589682039129,
+    "epoch": 0.9960474308300395
+  },
+  "settings": {
+    "model_id": "LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct",
+    "model_revision": "e949c91dec92095908d34e6b560af77dd0c993f8",
+    "prompt_version": "concise_by_qtype_no_system_v2",
+    "seed": 42,
+    "beta": 0.1,
+    "learning_rate": 5e-06,
+    "num_train_epochs": 1,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 16,
+    "max_length": 2048,
+    "max_prompt_length": 1024,
+    "bf16": true,
+    "gradient_checkpointing": true,
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "out_proj",
+        "c_fc_0",
+        "c_fc_1",
+        "c_proj"
+      ]
+    },
+    "pair_policy": {
+      "chosen_label": "정답",
+      "rejected_label": "오답",
+      "exclude_review_candidates": true,
+      "exclude_truncated": true,
+      "exclude_empty_answers": true,
+      "include_refusal_pairs": false,
+      "same_question_only": true
+    }
+  }
+}
