@@ -11,7 +11,7 @@
   "wrong_split": 0,
   "wrong_generation_index": 0,
   "checkpoint": [
-    "/home/std-202404419/workspace/medical-qa-hallucination/checkpoints/dpo/full/final"
+    "/home/std-202404419/workspace/medical-qa-hallucination/checkpoints/dpo/matched_640/final"
   ],
   "valid_settings_match": {
     "model_id": true,
@@ -21,6 +21,8 @@
     "checkpoint": true,
     "run_name": true
   },
-  "generation_time": "00:29:46",
-  "slurm_job_id": 3177
+  "generation_time": "00:16:17",
+  "slurm_job_id": 3203,
+  "exit_code": "0:0",
+  "adapter_sha256": "4f3b4d055270545215736a8c425510419966befd6be8ffbf3ae92cb3b9111b23"
 }
