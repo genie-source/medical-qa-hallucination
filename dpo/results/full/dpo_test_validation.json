@@ -1,0 +1,26 @@
+{
+  "expected_questions": 366,
+  "generated_answers": 366,
+  "unique_record_ids": 366,
+  "duplicate_answers": 0,
+  "missing_questions": 0,
+  "unexpected_questions": 0,
+  "empty_answers": 0,
+  "truncated_answers": 1,
+  "missing_truncated_flags": 0,
+  "wrong_split": 0,
+  "wrong_generation_index": 0,
+  "checkpoint": [
+    "/home/std-202404419/workspace/medical-qa-hallucination/checkpoints/dpo/full/final"
+  ],
+  "valid_settings_match": {
+    "model_id": true,
+    "model_revision": true,
+    "prompt_version": true,
+    "generation_config": true,
+    "checkpoint": true,
+    "run_name": true
+  },
+  "generation_time": "00:29:46",
+  "slurm_job_id": 3177
+}
